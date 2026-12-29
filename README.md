@@ -15,9 +15,9 @@ Predicting the **Remaining Useful Life (RUL)** of Lithium-Ion batteries from ope
 | :--- | :--- |
 | **Best CV R²** | **0.9761** |
 | **Test R²** | **0.9857** |
-| **MAE** | **2.88** cycles |
+| **MAE** | **2.88**  |
 | **MSE** | **25.50** |
-| **RMSE** | **5.05** cycles |
+| **RMSE** | **5.05** |
 
 *(Full precision: CV R² = `0.97609`, Test R² = `0.98573`, MAE = `2.8765`, MSE = `25.5014`, RMSE = `5.0499`)*
 
